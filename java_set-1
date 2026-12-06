@@ -1,0 +1,79 @@
+1 | Java Program to Find the Largest Number Among 3 Numbers:
+
+import java.util.*;
+
+class Large3{
+  public static void main(String[] args){
+    Scanner scr = new Scanner(System.in);
+    System.out.print("Enter 3 numbers: ");
+    int a= scr.nextInt();
+    int b= scr.nextInt();
+    int c= scr.nextInt();
+
+    if(a>=b && a>=c){
+      System.out.println(a+" is the largest number.");
+    }else if (b>=a && b>=c) {
+      System.out.println(b+" is the largest number.");
+    }else if(c>=b && c>=a){
+      System.out.println(c+" is the largest number.");  
+    }
+    else{
+      System.out.println("All Numbers are equal.");
+    }
+    scr.close();
+  }
+}
+
+OUTPUT:
+
+1) Enter 3 numbers: 50 20 10
+   50 is the largest number.
+
+2) Enter 3 numbers: 10 60 30
+   60 is the largest number.
+
+3) Enter 3 numbers: 10 20 90
+   90 is the largest number.
+
+4) Enter 3 numbers: 25 25 25
+   25 is the largest number.
+
+5) Enter 3 numbers: 50 50 20
+   50 is the largest number.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+2 | Java Program: Find the Largest Number Among Two Numbers
+
+import java.util.*;
+
+class Large2 {
+    public static void main(String[] args) {
+        Scanner scr = new Scanner(System.in);
+
+        System.out.print("Enter 2 numbers: ");
+        int a = scr.nextInt();
+        int b = scr.nextInt();
+
+        if (a > b) {
+            System.out.println(a + " is the largest number.");
+        } else if (b > a) {
+            System.out.println(b + " is the largest number.");
+        } else {
+            System.out.println("Both Numbers are equal.");
+        }
+
+        scr.close();
+    }
+}
+
+OUTPUT:
+
+1) Enter 2 numbers: 50 20
+   50 is the largest number.
+
+2) Enter 2 numbers: 10 60
+   60 is the largest number.
+
+3) Enter 2 numbers: 25 25
+   Both Numbers are equal.
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
